@@ -5,7 +5,7 @@
 **Everything I really know how to do. No shortcuts, just applied knowledge.**
 
 *Every repo here is a book: something I learned in school or in a course,<br>
-built by hand until I could explain every line of it.*
+built and rebuilt until I could explain every line of it.*
 
 </div>
 
